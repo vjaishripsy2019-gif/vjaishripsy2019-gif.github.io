@@ -28,8 +28,9 @@ Every push to `main` redeploys the site automatically. GitHub Pages is set to **
 | `assets/images/` | Optimised WebP/JPEG photographs, posters, handwritten feedback notes, portrait, OG image |
 | `assets/video/` | Web-optimised MP4 films: *Soulful Mind Nest* (0:45), three participant reflections, studio loop |
 | `assets/favicon.svg` | Brand favicon |
-| `profile.pdf` | Three-page A4 profile / CV (also printable from `profile.html`) |
-| `profile.html` | Print stylesheet source for the PDF |
+| `profile.pdf` | Three-page A4 profile / CV — profile & contact, approach & experience, DMT community work & feedback (~1.7 MB) |
+| `profile.html` | Print source for the PDF (open in Chrome → Print → Save as PDF, A4, margins off, background graphics on) |
+| `assets/print/` | Optimised JPEGs and paper-grain tile used only by `profile.html` |
 | `.nojekyll` | Tells GitHub Pages to serve all files as-is (no Jekyll build) |
 
 ### Website sections
@@ -76,6 +77,22 @@ Then open <http://localhost:8000>.
 - **Videos:** replace files in `assets/video/` keeping the same names (MP4, H.264 + AAC, `+faststart`, 720×1280 portrait recommended). Update durations in the HTML labels and `data-meta` attributes if lengths change.
 - **Contact form:** the form composes a `mailto:` message to `vjaishripsy2019@gmail.com`; there is no backend. If you later want direct form delivery, connect a service such as Formspree and change the submit handler in `script.js`.
 - **Email/phone:** search `index.html` for `vjaishripsy2019@gmail.com` and `+919003095053` (also in the JSON-LD block at the top).
+
+---
+
+## Regenerating the PDF profile
+
+`profile.html` is a print-ready, three-page A4 document using the same fonts, colours and photographs as the website. The quickest way to rebuild `profile.pdf` on macOS:
+
+```bash
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --disable-gpu \
+  --no-pdf-header-footer --allow-file-access-from-files --virtual-time-budget=4000 \
+  --print-to-pdf="$PWD/profile.pdf" "file://$PWD/profile.html"
+```
+
+Or open `profile.html` in Chrome, choose **Print → Save as PDF**, set paper to **A4**, margins **None**, and tick **Background graphics**. Pages are fixed at 210 × 297 mm, so content will not reflow. The print-specific images in `assets/print/` keep the PDF small; if you swap a photo on the site, update the matching JPEG there too.
+
+The PDF is published alongside the site at **https://vjaishripsy2019-gif.github.io/profile.pdf** and can be shared directly with schools, clinics and event partners.
 
 ---
 
