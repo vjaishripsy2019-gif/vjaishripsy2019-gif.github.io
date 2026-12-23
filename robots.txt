@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vjaishripsy2019-gif.github.io/sitemap.xml
