@@ -312,35 +312,43 @@
   /* ------------------------------------------------------------------------
      Studio loop — lazy play when in view
      ------------------------------------------------------------------------ */
-  const loopVideo = $('[data-loop-video]');
-  if (loopVideo) {
-    let loopLoaded = false;
-    const tryPlay = () => {
-      if (prefersReduced.matches) return;
-      if (!loopLoaded) {
-        loopLoaded = true;
-        try { loopVideo.load(); } catch (err) { /* noop */ }
-      }
-      const p = loopVideo.play();
-      if (p && typeof p.catch === 'function') p.catch(() => {});
-    };
+  const loopVideos = $$('[data-loop-video]');
+  if (loopVideos.length) {
+    const controllers = loopVideos.map((video) => {
+      let loaded = false;
+      const tryPlay = () => {
+        if (prefersReduced.matches) return;
+        if (!loaded) {
+          loaded = true;
+          try { video.load(); } catch (err) { /* noop */ }
+        }
+        const p = video.play();
+        if (p && typeof p.catch === 'function') p.catch(() => {});
+      };
+      return { video, tryPlay };
+    });
+
     if ('IntersectionObserver' in window) {
       const loopObserver = new IntersectionObserver(
         (entries) => {
           entries.forEach((entry) => {
-            if (entry.isIntersecting) tryPlay();
-            else if (!loopVideo.paused) loopVideo.pause();
+            const ctrl = controllers.find((c) => c.video === entry.target);
+            if (!ctrl) return;
+            if (entry.isIntersecting) ctrl.tryPlay();
+            else if (!ctrl.video.paused) ctrl.video.pause();
           });
         },
         { threshold: 0.25 }
       );
-      loopObserver.observe(loopVideo);
+      controllers.forEach((c) => loopObserver.observe(c.video));
     } else {
-      tryPlay();
+      controllers.forEach((c) => c.tryPlay());
     }
     prefersReduced.addEventListener && prefersReduced.addEventListener('change', () => {
-      if (prefersReduced.matches) loopVideo.pause();
-      else tryPlay();
+      controllers.forEach((c) => {
+        if (prefersReduced.matches) c.video.pause();
+        else c.tryPlay();
+      });
     });
   }
 
