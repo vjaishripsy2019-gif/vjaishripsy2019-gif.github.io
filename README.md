@@ -26,9 +26,9 @@ Every push to `main` redeploys the site automatically. GitHub Pages is set to **
 | `script.js` | All interactions — nav, reveal on scroll, accessible tabs, filters, feedback wall, video/image modals, breathing orb, contact form, custom cursor, magnetic buttons |
 | `assets/fonts/` | Self-hosted **Instrument Serif** (regular + italic) and **Manrope** variable font |
 | `assets/images/` | Optimised WebP/JPEG photographs, posters, handwritten feedback notes, portrait, OG image |
-| `assets/video/` | Web-optimised MP4 films: *Soulful Mind Nest* (0:45), the English participant reflection, studio loop |
+| `assets/video/` | Web-optimised MP4 films: *Soulful Mind Nest* (0:45), the English participant reflection, the Tamil-language women's-circle reflection, studio loop |
 | `assets/favicon.png`, `assets/images/logo-mark.webp` | Brand favicon and circular Soulful Mind Nest logo mark used in the header, seal, footer and cards |
-| `profile.pdf` | Three-page A4 profile / CV — profile & contact, approach & experience, DMT community work & feedback (~1.7 MB) |
+| `profile.pdf` | Three-page A4 profile / CV — profile & contact, approach & experience, DMT community work & feedback (~1.6 MB) |
 | `profile.html` | Print source for the PDF (open in Chrome → Print → Save as PDF, A4, margins off, background graphics on) |
 | `assets/print/` | Optimised JPEGs and paper-grain tile used only by `profile.html` |
 | `.nojekyll` | Tells GitHub Pages to serve all files as-is (no Jekyll build) |
@@ -38,10 +38,10 @@ Every push to `main` redeploys the site automatically. GitHub Pages is set to **
 1. **Hero** — "Therapy — *a little gift to yourself,* a gentle space to pause, feel, heal, and *rediscover the person within.*" with arched portrait, rotating seal, handwritten note and areas of focus.
 2. **In good company** — infinite marquee of partner spaces and communities.
 3. **About** — narrative + bento of education and credentials.
-4. **The approach** — interactive four-thread panel (CBT & TA, somatic awareness & DMT, expressive arts, client-centred space) followed by the highlighted promise "Every session is shaped around *the person in front of me* — not a template." with a small gallery of session photos and a video loop.
+4. **The approach** — interactive four-thread panel (CBT & TA, somatic awareness & DMT, expressive arts, client-centred space) followed by the big highlighted promise "Every session is shaped around *the person in front of me* — not a template." and a "From sessions" gallery of session photos plus a short video clip.
 5. **Services** — individual counselling, DMT, school counselling & SEL, workshops & community wellbeing. Each *Enquire* link preselects the topic in the contact form.
-6. **Movement & community** — featured film *Soulful Mind Nest*, filterable grid of six DMT engagements (the Namelez Dance Studio card is text-only), and an "Inside the circle" process strip with a studio loop video.
-7. **Voices** — the English video reflection, a "beyond words" card and the handwritten feedback wall with drag/arrow navigation and a link to the original notes.
+6. **Movement & community** — featured film *Soulful Mind Nest*, filterable grid of five DMT engagements, and an "Inside the circle" process strip with a studio loop video.
+7. **Voices** — the English video reflection, the Tamil-language reflection from a women's DMT circle, a "beyond words" card and the handwritten feedback wall with drag/arrow navigation and a link to the original notes.
 8. **A pause** — the interactive "take one breath with me" orb: inhale 4s · hold 2s · exhale 6s × 3 cycles, cancelable at any time.
 9. **Say hello** — email, call and WhatsApp contact cards (+91 90427 66372), a mailto-based enquiry form (no backend, nothing stored), crisis note.
 10. **Footer** — brand, motto *Move. Feel. Understand.*, site links, consent note.
@@ -119,7 +119,7 @@ Add a file named `CNAME` containing your domain (e.g. `www.jaishrivasu.com`) and
 ## Content & consent notes
 
 - Photographs and reflections are shared with consent. Participants' names are withheld throughout the site and profile.
-- The English reflection is quoted with light punctuation edits from the participant's own words. The earlier Tamil-language video reflections have been removed from the site (the source files remain in `assets/video/` if needed later).
+- The English reflection is quoted with light punctuation edits from the participant's own words. The Tamil-language reflection from the women's DMT circle is presented as such, without translated quotes or invented subtitles. The earlier Chennai Runners Tamil clip is no longer linked from the site (the source file remains in `assets/video/` if needed later).
 - Handwritten notes are reproduced as written with light punctuation edits; scans of the original sheets are viewable in the feedback wall.
 - The website is for information and enquiry only and does not replace therapy or emergency care. It is not monitored for emergencies.
 

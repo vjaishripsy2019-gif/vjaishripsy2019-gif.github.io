@@ -205,7 +205,9 @@
   .p3-lede p { font-size: 7.6pt; line-height: 1.52; color: var(--ink-soft); }
   .p3-lede p + p { margin-top: 1.4mm; }
 
-  .eng-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.6mm 4mm; margin-top: .5mm; }
+  .eng-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 2.6mm 4mm; margin-top: .5mm; }
+  .eng { grid-column: span 2; min-width: 0; }
+  .eng:nth-child(n+4) { grid-column: span 3; }
   .eng figure { position: relative; margin: 0 0 1.5mm; height: 29.5mm; border-radius: 2.4mm; overflow: hidden; background: var(--oat); }
   .eng figure img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 36%; }
   .eng figure::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(12, 41, 36, .46), rgba(12, 41, 36, 0) 46%); }
@@ -491,27 +493,22 @@
           <p>Breath, rhythm and playful movement for a women-only runners&rsquo; circle.</p>
         </article>
         <article class="eng">
-          <figure><img src="assets/print/session-namelez.jpg" alt="A women's circle with flower rangoli at Namelez Dance Studio"><span class="eng-num">02</span><span class="eng-badge">Women</span></figure>
-          <h4>Namelez Dance Studio</h4>
-          <p>Presence, play and a circle that holds &mdash; no choreography, no performance.</p>
-        </article>
-        <article class="eng">
-          <figure><img src="assets/print/session-thera-space.jpg" alt="Participants dancing during an experiential DMT session for MSW students at Thera Space"><span class="eng-num">03</span><span class="eng-badge">Students</span></figure>
+          <figure><img src="assets/print/session-thera-space.jpg" alt="Participants dancing during an experiential DMT session for MSW students at Thera Space"><span class="eng-num">02</span><span class="eng-badge">Students</span></figure>
           <h4>Thera Space <em>&middot; Event</em></h4>
           <p>An experiential DMT session for MSW psychology students &mdash; the body as a resource for future mental-health professionals.</p>
         </article>
         <article class="eng">
-          <figure><img src="assets/print/session-nyra.jpg" alt="Children moving together in a classroom at Nyra School Academy"><span class="eng-num">04</span><span class="eng-badge">Children</span></figure>
+          <figure><img src="assets/print/session-nyra.jpg" alt="Children moving together in a classroom at Nyra School Academy"><span class="eng-num">03</span><span class="eng-badge">Children</span></figure>
           <h4>Nyra School Academy</h4>
           <p>Movement, imagination and socio-emotional learning, adapted for young children.</p>
         </article>
         <article class="eng">
-          <figure><img src="assets/print/session-movementlab.jpg" alt="Young adults in a movement circle in the red studio at The Movement Lab"><span class="eng-num">05</span><span class="eng-badge">Young adults</span></figure>
+          <figure><img src="assets/print/session-movementlab.jpg" alt="Young adults in a movement circle in the red studio at The Movement Lab"><span class="eng-num">04</span><span class="eng-badge">Young adults</span></figure>
           <h4>The Movement Lab</h4>
           <p>Tuning into the body, naming what is present, practising being with others without judgement.</p>
         </article>
         <article class="eng">
-          <figure><img src="assets/print/session-ngo.jpg" alt="A community group of women and men posing together in a library room during an NGO session"><span class="eng-num">06</span><span class="eng-badge">Community</span></figure>
+          <figure><img src="assets/print/session-ngo.jpg" alt="A community group of women and men posing together in a library room during an NGO session"><span class="eng-num">05</span><span class="eng-badge">Community</span></figure>
           <h4>An NGO <em>&middot; Community sessions</em></h4>
           <p>Movement and wellbeing sessions conducted with an NGO &mdash; meeting people where they are, with warmth and respect.</p>
         </article>
